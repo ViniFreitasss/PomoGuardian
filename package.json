@@ -1,0 +1,22 @@
+{
+  "name": "pomofairplay",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node arduino_hcsr04/johnny-five-bridge.js",
+    "start:torso": "node arduino_hcsr04/johnny-five-bridge-torso.js",
+    "start:nut": "node arduino_hcsr04/johnny-five-bridge-nut.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "firmata-io": "^2.3.0",
+    "johnny-five": "^2.1.0",
+    "serialport": "^13.0.0"
+  }
+}
