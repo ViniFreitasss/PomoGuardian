@@ -1,13 +1,13 @@
 {
   "name": "pomofairplay",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Bridge Node.js: FirmataExpress + HC-SR04, LEDs e automação Windows (nut) opcional.",
+  "main": "johnny-five-bridge.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node arduino_hcsr04/johnny-five-bridge.js",
-    "start:torso": "node arduino_hcsr04/johnny-five-bridge-torso.js",
-    "start:nut": "node arduino_hcsr04/johnny-five-bridge-nut.js"
+    "start": "node johnny-five-bridge.js",
+    "start:torso": "node johnny-five-bridge-torso.js",
+    "start:nut": "node johnny-five-bridge-nut.js"
   },
   "keywords": [],
   "author": "",
